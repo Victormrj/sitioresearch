@@ -6,6 +6,7 @@
   <title>Tesistas · Dr. Jorge Alberto Fuentes-Pacheco</title>
   <meta name="description" content="Tesistas de doctorado, maestría y licenciatura del Dr. Jorge Alberto Fuentes-Pacheco (TecNM/CENIDET).">
   <link rel="stylesheet" href="estilos.css">
+  <script src="datos/perfil.js"></script>
 </head>
 <body data-pagina="tesistas">
   <header class="barra" id="barra"></header>
@@ -16,8 +17,11 @@
       <div id="grupo"></div>
     </section>
   </main>
+  <div class="contenedor mapa-visitas" id="mapa-visitas"><script>
+    if (typeof MAPA_VISITAS === "string" && MAPA_VISITAS.trim()) document.write(MAPA_VISITAS);
+    else document.getElementById("mapa-visitas").style.display = "none";
+  </script></div>
   <footer class="pie"><div class="contenedor" id="pie"></div></footer>
-  <script src="datos/perfil.js"></script>
   <script src="datos/publicaciones.js"></script>
   <script src="datos/tesistas.js"></script>
   <script src="sitio.js"></script>

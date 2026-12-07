@@ -121,6 +121,11 @@ h2.seccion { font-family: var(--serif); font-size: .95rem; letter-spacing: .08em
 .tesista .tema span { font-style: normal; font-weight: 600; }
 .tesista .descripcion { margin: 0 auto; font-size: .92rem; text-align: left; max-width: 34rem; }
 
+/* ---------- Mapa de visitantes ---------- */
+.mapa-visitas { display: flex; justify-content: center; padding-top: 1.5rem; padding-bottom: 1.5rem; border-top: 1px solid var(--linea); }
+.mapa-visitas > * { max-width: 100%; }
+.mapa-visitas img, .mapa-visitas canvas, .mapa-visitas iframe { max-width: 100%; height: auto; }
+
 /* ---------- Pie ---------- */
 .pie { border-top: 1px solid var(--linea); background: var(--suave); padding: 1.2rem 0; font-size: .82rem; color: var(--tenue); margin-top: 1rem; }
 

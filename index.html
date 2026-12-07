@@ -6,6 +6,7 @@
   <title>Dr. Jorge Alberto Fuentes-Pacheco · TecNM/CENIDET</title>
   <meta name="description" content="Sitio académico del Dr. Jorge Alberto Fuentes-Pacheco, investigador del TecNM/CENIDET en visión por computadora, aprendizaje profundo y agricultura de precisión.">
   <link rel="stylesheet" href="estilos.css">
+  <script src="datos/perfil.js"></script>
 </head>
 <body data-pagina="inicio">
   <header class="barra" id="barra"></header>
@@ -35,8 +36,11 @@
       <div class="contacto" id="contacto-datos"></div>
     </section>
   </main>
+  <div class="contenedor mapa-visitas" id="mapa-visitas"><script>
+    if (typeof MAPA_VISITAS === "string" && MAPA_VISITAS.trim()) document.write(MAPA_VISITAS);
+    else document.getElementById("mapa-visitas").style.display = "none";
+  </script></div>
   <footer class="pie"><div class="contenedor" id="pie"></div></footer>
-  <script src="datos/perfil.js"></script>
   <script src="datos/publicaciones.js"></script>
   <script src="datos/tesistas.js"></script>
   <script src="sitio.js"></script>

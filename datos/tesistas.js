@@ -4,7 +4,7 @@ const TESISTAS = [
     nombre: "Víctor Manuel Romero Juárez",
     nivel: "doctorado",
     estado: "actual",
-    foto: "img/tesistas/victor-romero.jpg",
+    foto: "img/tesistas/victor-romero.jpeg",
     desde: "",
     egreso: "",
     tema: {

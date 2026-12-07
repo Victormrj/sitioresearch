@@ -14,6 +14,9 @@ const PERFIL = {
   posgradoUrl: "https://cenidet.tecnm.mx/",
 };
 
+
+const MAPA_VISITAS = `<script type="text/javascript" id="mmvst_globe" src="//mapmyvisitors.com/globe.js?d=9fnzqrmL6M3uF4Rcg1ezzJQiyAZmovppNtoCEKmWfdk"></script>`;
+
 const NOTICIAS = [
   { fecha: { es: "Ago 2026", en: "Aug 2026" },
     es: "Artículo publicado en <i>Algorithms</i> (MDPI) sobre la clasificación no destructiva de la madurez del mango Ataulfo.",
@@ -62,6 +65,7 @@ const TEXTOS = {
     contacto: "Contacto", correo: "Correo", oficina: "Dirección",
     direccion: "TecNM/CENIDET, Interior Internado Palmira s/n, Col. Palmira, C.P. 62490, Cuernavaca, Morelos, México",
     perfiles: "Perfiles académicos",
+    // Publicaciones
     pubsTitulo: "Publicaciones",
     metricasLinea: (m) => `${m.citas.toLocaleString("es-MX")} citas · índice h ${m.h} · índice i10 ${m.i10} (Google Scholar, ${m.fecha.es})`,
     filtros: { todas: "Todas", revista: "Revistas", congreso: "Congresos" },
@@ -70,6 +74,7 @@ const TEXTOS = {
     citado: (n) => `Citado ${n} ${n === 1 ? "vez" : "veces"}`,
     articulo: "Artículo", pdf: "PDF", codigo: "Código", proyecto: "Proyecto",
     copiarCita: "Copiar cita", copiarBibtex: "BibTeX", copiada: "¡Copiado!",
+    // Tesistas
     grupoTitulo: "Tesistas",
     grupoIntro: "Estudiantes de posgrado y licenciatura que desarrollan su tesis bajo la dirección o codirección del Dr. Fuentes-Pacheco en el TecNM/CENIDET.",
     secciones: { doctorado: "Doctorado", maestria: "Maestría", licenciatura: "Licenciatura", egresados: "Egresados" },

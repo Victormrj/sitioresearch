@@ -6,6 +6,7 @@
   <title>Publicaciones · Dr. Jorge Alberto Fuentes-Pacheco</title>
   <meta name="description" content="Publicaciones del Dr. Jorge Alberto Fuentes-Pacheco (TecNM/CENIDET).">
   <link rel="stylesheet" href="estilos.css">
+  <script src="datos/perfil.js"></script>
 </head>
 <body data-pagina="publicaciones">
   <header class="barra" id="barra"></header>
@@ -27,8 +28,11 @@
       <div id="lista-pubs"></div>
     </section>
   </main>
+  <div class="contenedor mapa-visitas" id="mapa-visitas"><script>
+    if (typeof MAPA_VISITAS === "string" && MAPA_VISITAS.trim()) document.write(MAPA_VISITAS);
+    else document.getElementById("mapa-visitas").style.display = "none";
+  </script></div>
   <footer class="pie"><div class="contenedor" id="pie"></div></footer>
-  <script src="datos/perfil.js"></script>
   <script src="datos/publicaciones.js"></script>
   <script src="datos/tesistas.js"></script>
   <script src="sitio.js"></script>
