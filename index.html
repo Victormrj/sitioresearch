@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dr. Jorge Alberto Fuentes-Pacheco · TecNM/CENIDET</title>
+  <meta name="description" content="Sitio académico del Dr. Jorge Alberto Fuentes-Pacheco, investigador del TecNM/CENIDET en visión por computadora, aprendizaje profundo y agricultura de precisión.">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body data-pagina="inicio">
+  <header class="barra" id="barra"></header>
+  <main class="contenedor">
+    <section class="perfil">
+      <div class="foto" id="foto" aria-hidden="true"></div>
+      <div class="perfil-texto">
+        <h1 id="nombre"></h1>
+        <p class="cargo" id="cargo"></p>
+        <ul class="adscripciones" id="adscripciones"></ul>
+        <ul class="chips" id="enlaces-perfil"></ul>
+      </div>
+    </section>
+
+    <section class="bloque" id="bio"></section>
+
+    <aside class="aviso" id="aviso"></aside>
+
+    <section class="bloque" aria-labelledby="t-noticias">
+      <h2 id="t-noticias"></h2>
+      <ul class="noticias" id="noticias"></ul>
+      <button type="button" class="ver-mas" id="ver-mas" hidden></button>
+    </section>
+
+    <section class="bloque" id="contacto" aria-labelledby="t-contacto">
+      <h2 id="t-contacto"></h2>
+      <div class="contacto" id="contacto-datos"></div>
+    </section>
+  </main>
+  <footer class="pie"><div class="contenedor" id="pie"></div></footer>
+  <script src="datos/perfil.js"></script>
+  <script src="datos/publicaciones.js"></script>
+  <script src="datos/tesistas.js"></script>
+  <script src="sitio.js"></script>
+</body>
+</html>

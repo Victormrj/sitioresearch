@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Publicaciones · Dr. Jorge Alberto Fuentes-Pacheco</title>
+  <meta name="description" content="Publicaciones del Dr. Jorge Alberto Fuentes-Pacheco (TecNM/CENIDET).">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body data-pagina="publicaciones">
+  <header class="barra" id="barra"></header>
+  <main class="contenedor">
+    <section class="bloque primero">
+      <div class="titulo-pagina">
+        <h1 id="t-pagina"></h1>
+        <ul class="chips" id="chips-pubs"></ul>
+      </div>
+      <p class="nota" id="metricas"></p>
+      <div class="controles">
+        <div class="filtros" role="group" id="filtros">
+          <button type="button" data-filtro="todas" aria-pressed="true"></button>
+          <button type="button" data-filtro="revista" aria-pressed="false"></button>
+          <button type="button" data-filtro="congreso" aria-pressed="false"></button>
+        </div>
+        <input type="search" id="buscar" autocomplete="off">
+      </div>
+      <div id="lista-pubs"></div>
+    </section>
+  </main>
+  <footer class="pie"><div class="contenedor" id="pie"></div></footer>
+  <script src="datos/perfil.js"></script>
+  <script src="datos/publicaciones.js"></script>
+  <script src="datos/tesistas.js"></script>
+  <script src="sitio.js"></script>
+</body>
+</html>
